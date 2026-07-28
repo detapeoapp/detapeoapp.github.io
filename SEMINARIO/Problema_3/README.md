@@ -1,21 +1,37 @@
 # Algoritmos de optimización - Problema 3
 
-Trabajo práctico de la asignatura **Algoritmos de Optimización**.
+**Autor:** Javier Camara Ezquerra
 
 ## Problema resuelto
 
-**Combinar cifras y operaciones**: construir expresiones con cinco cifras distintas del 1 al 9 y los cuatro operadores `+`, `-`, `*` y `/`, sin repetirlos, respetando la precedencia estándar.
+Se combinan cinco cifras distintas del 1 al 9 con los cuatro operadores `+`, `-`, `*` y `/`, utilizando cada operador una sola vez y respetando la prioridad habitual de las operaciones.
 
-## Contenido
+La expresión contiene cinco cifras porque cuatro operadores alternados necesitan una cifra inicial y otra después de cada operador:
 
-- `Algoritmos_Optimizacion_Problema_3.ipynb`: notebook ejecutado, comentado y autocontenido.
+`cifra - operador - cifra - operador - cifra - operador - cifra - operador - cifra`
+
+## Notebook final
+
+- `Javier_Camara_Ezquerra_Algoritmos_Problema_3.ipynb`: versión final, explicada y preparada para su ejecución.
+
+El PDF, el notebook ejecutado, el HTML y el Word se adjuntan por separado en la entrega del aula virtual. El repositorio actúa como copia de respaldo del código.
+
+## Equipo de referencia
+
+- Intel Core i5 750 a 2,67 GHz.
+- 8 GB de RAM a 1333 MHz.
+- AMD Radeon HD 5800 Series, 1 GB.
+- 932 GB de almacenamiento.
+
+El algoritmo se ejecuta principalmente en la CPU. La tarjeta gráfica no interviene. Los tiempos se recalculan cada vez que se ejecuta el notebook y pueden variar según la carga del equipo; por ello, la comparación se apoya también en el número de expresiones, estados y transiciones.
 
 ## Resultados principales
 
-- 362.880 expresiones válidas.
+- 15.116.544 posibilidades si se permiten repeticiones.
+- 362.880 expresiones al impedir repeticiones.
+- 3.408 resultados racionales distintos.
 - Mínimo global: `-495/7`.
 - Máximo global: `473/6`.
-- Enteros alcanzables: todos los valores de `-69` a `77`.
-- Los únicos enteros no alcanzables dentro del intervalo delimitado por los extremos globales son `-70` y `78`.
-
-El PDF y el HTML se generan a partir del notebook ejecutado y se adjuntan por separado en la entrega del aula virtual.
+- Enteros alcanzables: todos desde `-69` hasta `77`.
+- Enteros no alcanzables dentro del intervalo global: `-70` y `78`.
+- La programación dinámica reduce el recuento de pasos/transiciones de 1.451.520 a 191.712 para esta instancia, un 86,79 %.
